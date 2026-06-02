@@ -1,9 +1,9 @@
-import { FaApple } from "react-icons/fa";
+import Button from "./components/Button/Button";
 
 function App() {
   return (
     <div>
-      <FaApple color="red" size="40" />
+      <Button onClick={() => {}}>My Button</Button>
     </div>
   );
 }
