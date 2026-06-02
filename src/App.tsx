@@ -1,13 +1,10 @@
-import { useState } from "react";
-import Alert from "./components/Alert";
-import Button from "./components/Button";
-import ListGroup from "./components/ListGroup";
+import { FaApple } from "react-icons/fa";
 
 function App() {
-  const cities = ["Hyderabad", "Bengaluru", "Mumbai", "Pune"];
-  const handleClick = (item: string) => console.log(item);
   return (
-    <ListGroup items={cities} heading="Cities" onSelectedItem={handleClick} />
+    <div>
+      <FaApple color="red" size="40" />
+    </div>
   );
 }
 
